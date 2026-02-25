@@ -42,3 +42,24 @@ Embedded system logic control
 
 Author
 Avadhut
+
+Pin configuration:-
+
+---------------------GSM-------------------
+GSM TX → GPIO 16
+GSM RX → GPIO 17
+--------------------GPS----------------------------
+GPS TX → GPIO 4
+GPS RX → Not connected
+----------------EMERGENCY SW-----------------------
+SW →  GPIO 25
+---------------------ULTRASONIC SENSOR----------------------
+TRIG → GPIO5  
+ECHO → GPIO18  
+----------------------SOIL MOISTURE SENSOR-----------------------------
+AO → GPIO 34
+-----------------------buzzer---------------------------------
+GPIO 27
+---------------------------VOICEPLAYBACK MODULE-------------------------
+playl:-gpio25(ultrasonic) 
+
